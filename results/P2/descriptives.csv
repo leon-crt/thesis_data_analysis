@@ -1,0 +1,34 @@
+,,Player2,RL_P2
+AA/min,mean,5.89,7.26
+AA/min,std,3.13,3.01
+AA/min,median,5.87,6.79
+Ground Techs/min,mean,0.42,0.0
+Ground Techs/min,std,0.78,0.0
+Ground Techs/min,median,0.0,0.0
+Parries/min,mean,1.62,0.63
+Parries/min,std,1.8,1.0
+Parries/min,median,1.42,0.0
+no of Combos/min,mean,2.31,2.08
+no of Combos/min,std,1.4,1.31
+no of Combos/min,median,2.05,1.66
+Jumps/min,mean,9.63,8.38
+Jumps/min,std,5.35,4.7
+Jumps/min,median,8.85,7.33
+Supers/min,mean,1.59,1.02
+Supers/min,std,1.48,1.15
+Supers/min,median,1.42,1.09
+Dashes/min,mean,5.18,8.34
+Dashes/min,std,3.47,4.38
+Dashes/min,median,5.5,7.63
+Player Throws/min,mean,3.19,0.13
+Player Throws/min,std,2.48,0.4
+Player Throws/min,median,2.92,0.0
+Opponent Throws/min,mean,1.86,0.66
+Opponent Throws/min,std,1.62,1.08
+Opponent Throws/min,median,1.94,0.0
+Max Combo Len,mean,2.05,1.92
+Max Combo Len,std,1.0,0.48
+Max Combo Len,median,2.0,2.0
+Tech Prop,mean,0.14,0.0
+Tech Prop,std,0.18,0.0
+Tech Prop,median,0.0,0.0
